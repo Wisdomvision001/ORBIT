@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORBIT — Code / Data / Design</title>
+<meta name="description" content="ORBIT is a studio working at the intersection of code, data and design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<nav class="nav" id="nav">
+  <a href="#top" class="nav__logo">
+    <span class="nav__logo-mark" aria-hidden="true"></span>
+    ORBIT
+  </a>
+  <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav__links" id="navLinks">
+    <a href="#work">Work</a>
+    <a href="#services">Practice</a>
+    <a href="#process">Process</a>
+    <a href="#contact" class="nav__cta">Start a project</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero__text">
+    <p class="eyebrow"><span class="eyebrow__dot"></span> Code · Data · Design</p>
+    <h1 class="hero__title">
+      Three orbits.<br>
+      <span class="hero__title-accent">One trajectory.</span>
+    </h1>
+    <p class="hero__sub">
+      We build products where engineering, data and visual craft move as a single system —
+      not three departments passing files back and forth.
+    </p>
+    <div class="hero__actions">
+      <a href="#work" class="btn btn--primary">See the work</a>
+      <a href="#contact" class="btn btn--ghost">Start a project →</a>
+    </div>
+    <div class="hero__stats">
+      <div><strong>03</strong><span>disciplines, one team</span></div>
+      <div><strong>24h</strong><span>average first response</span></div>
+      <div><strong>100%</strong><span>responsive, always</span></div>
+    </div>
+  </div>
+
+  <div class="hero__orbit" id="orbitStage" aria-hidden="true">
+    <div class="orbit-system" id="orbitSystem">
+      <div class="orbit-core"></div>
+      <div class="ring ring--code">
+        <span class="ring__label">CODE</span>
+        <span class="ring__node"></span>
+      </div>
+      <div class="ring ring--data">
+        <span class="ring__label">DATA</span>
+        <span class="ring__node"></span>
+      </div>
+      <div class="ring ring--design">
+        <span class="ring__label">DESIGN</span>
+        <span class="ring__node"></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="services" id="services">
+    <p class="section-kicker">Practice / 01</p>
+    <h2 class="section-title">Every project moves through three orbits</h2>
+
+    <div class="cards">
+      <article class="tilt-card" data-tilt>
+        <span class="tilt-card__index">01</span>
+        <h3>Code</h3>
+        <p>Interfaces and systems built to hold up under real traffic — clean architecture, accessible markup, animation that earns its place.</p>
+        <ul class="tilt-card__tags">
+          <li>JavaScript</li><li>Responsive builds</li><li>Web performance</li>
+        </ul>
+      </article>
+
+      <article class="tilt-card" data-tilt>
+        <span class="tilt-card__index">02</span>
+        <h3>Data</h3>
+        <p>Raw numbers turned into decisions — cleaned, modeled and visualised so the pattern is obvious before the meeting starts.</p>
+        <ul class="tilt-card__tags">
+          <li>Python</li><li>Dashboards</li><li>Analysis</li>
+        </ul>
+      </article>
+
+      <article class="tilt-card" data-tilt>
+        <span class="tilt-card__index">03</span>
+        <h3>Design</h3>
+        <p>Visual identity that survives contact with a screen, a print shop and a phone camera — logos, layouts, and full brand systems.</p>
+        <ul class="tilt-card__tags">
+          <li>Branding</li><li>Print & digital</li><li>Art direction</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <p class="section-kicker">Work / 02</p>
+    <h2 class="section-title">Selected orbits</h2>
+
+    <div class="work-grid">
+      <article class="work-card work-card--lg" data-tilt data-tilt-max="6">
+        <div class="work-card__glow"></div>
+        <span class="work-card__tag">Product · Web</span>
+        <h3>Signal — real-time response mapping</h3>
+        <p>A geolocation-driven dashboard that turns scattered emergency reports into a single live map, cutting response coordination time.</p>
+        <span class="work-card__link">Case study →</span>
+      </article>
+
+      <article class="work-card" data-tilt data-tilt-max="8">
+        <span class="work-card__tag">Data</span>
+        <h3>Field Notes</h3>
+        <p>A survey pipeline that cleans, models and charts community health data for a small NGO team.</p>
+        <span class="work-card__link">View →</span>
+      </article>
+
+      <article class="work-card" data-tilt data-tilt-max="8">
+        <span class="work-card__tag">Design</span>
+        <h3>Kiln</h3>
+        <p>Full brand identity for a ceramics studio — mark, packaging and a print system built for a small press run.</p>
+        <span class="work-card__link">View →</span>
+      </article>
+
+      <article class="work-card" data-tilt data-tilt-max="8">
+        <span class="work-card__tag">Web</span>
+        <h3>Northbound</h3>
+        <p>A portfolio site for a photographer, built around a single continuous scroll and almost no chrome.</p>
+        <span class="work-card__link">View →</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <p class="section-kicker">Process / 03</p>
+    <h2 class="section-title">How the orbit closes</h2>
+
+    <ol class="process-list">
+      <li>
+        <span class="process-list__num">01</span>
+        <div>
+          <h3>Read the problem</h3>
+          <p>Before a single pixel or line of code, we map what the data actually says and who has to use this thing.</p>
+        </div>
+      </li>
+      <li>
+        <span class="process-list__num">02</span>
+        <div>
+          <h3>Build in the open</h3>
+          <p>Working versions early and often — you see structure before polish, so course corrections are cheap.</p>
+        </div>
+      </li>
+      <li>
+        <span class="process-list__num">03</span>
+        <div>
+          <h3>Ship and measure</h3>
+          <p>Launch is the start of the data, not the end of the project. We watch what happens and adjust.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact__panel">
+      <p class="section-kicker">Contact / 04</p>
+      <h2 class="section-title">Start a project</h2>
+      <p class="contact__sub">Tell us what you're building. We reply within a day.</p>
+
+      <form class="contact__form" onsubmit="return false;">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="message">What are we building?</label>
+          <textarea id="message" rows="4" placeholder="A quick brief is enough to start."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--wide">Send message</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> ORBIT Studio</span>
+  <div class="footer__links">
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
